@@ -1,0 +1,58 @@
+[
+  {
+    "year": 1,
+    "title": "Year 1: Core Foundations & Computational Thinking",
+    "semesters": "Sem 1 & Sem 2",
+    "focus": "Programming syntax, engineering math, Git, and curiosity-driven mini builds.",
+    "milestones": [
+      "Master Python basics + Java OOP fundamentals",
+      "Solve 100 foundational logic & array problems",
+      "Build 2 CLI/web mini-projects and publish on GitHub",
+      "Target 8.5+ SGPA in Semester 1 & 2"
+    ],
+    "deliverable": "Personal Portfolio Website + Clean GitHub Profile",
+    "_id": "0a6e866946aa"
+  },
+  {
+    "year": 2,
+    "title": "Year 2: Core CS/Branch Mastery & First Hackathon",
+    "semesters": "Sem 3 & Sem 4",
+    "focus": "DSA, SQL/NoSQL databases, OS/Networks, and competitive/hackathon execution.",
+    "milestones": [
+      "Complete Data Structures & Algorithms (Trees, Graphs, DP)",
+      "Design relational schemas (SQLite/PostgreSQL) + MongoDB document APIs",
+      "Participate in at least 2 hackathons (Smart India / Devfolio)",
+      "Earn 1 verified core certification (NPTEL / Cloud Foundations)"
+    ],
+    "deliverable": "Full-Stack Flask/Java + SQL/MongoDB Application",
+    "_id": "9642980d9b36"
+  },
+  {
+    "year": 3,
+    "title": "Year 3: Specialization, Internships & System Design",
+    "semesters": "Sem 5 & Sem 6",
+    "focus": "Production engineering, summer internships, research papers, or GATE/GRE prep.",
+    "milestones": [
+      "Build an industry-grade capstone with CI, tests, and cloud deployment",
+      "Complete 350+ medium/hard coding problems & mock interviews",
+      "Secure a Summer Internship (Software, AI, or Core R&D)",
+      "Lock track: Campus Placements vs Higher Studies (GATE / MS / MBA)"
+    ],
+    "deliverable": "Production Capstone + Internship Experience Letter",
+    "_id": "51602c7825d4"
+  },
+  {
+    "year": 4,
+    "title": "Year 4: Placements, Final Capstone & Career Launch",
+    "semesters": "Sem 7 & Sem 8",
+    "focus": "Full-time offers, final thesis/patent, and smooth transition to industry or grad school.",
+    "milestones": [
+      "Clear company OA, DSA, System Design, and HR interview levels",
+      "Defend Final Year Major Project / IEEE Research Paper",
+      "Finalize university applications (SOP/LOR) if pursuing MS/M.Tech",
+      "Mentor juniors and document open-source contributions"
+    ],
+    "deliverable": "Full-Time Offer / Graduate Admit + Published Capstone",
+    "_id": "eb4315eb73d2"
+  }
+]

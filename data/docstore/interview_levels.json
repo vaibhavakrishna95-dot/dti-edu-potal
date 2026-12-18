@@ -1,0 +1,51 @@
+[
+  {
+    "level": 1,
+    "name": "Level 1: Online Assessment (OA) & Aptitude",
+    "format": "60-90 mins | 2-3 Coding Problems + CS MCQs + Quantitative Aptitude",
+    "focus": [
+      "Arrays, Strings, Hashing",
+      "Time/Space Complexity",
+      "SQL Queries",
+      "OOP & OS MCQs"
+    ],
+    "pass_tip": "Aim for 100% test-case pass on Easy/Medium and zero silly edge-case bugs.",
+    "_id": "c8c13106172f"
+  },
+  {
+    "level": 2,
+    "name": "Level 2: Technical DSA & Live Coding",
+    "format": "45-60 mins | 1-2 Live Algorithmic Problems on Shared Editor",
+    "focus": [
+      "Trees, Graphs, Sliding Window, DP",
+      "Dry-run explanation before coding",
+      "Clean modular functions"
+    ],
+    "pass_tip": "Think out loud: clarify constraints, state brute force, then optimize.",
+    "_id": "3964a7c27a07"
+  },
+  {
+    "level": 3,
+    "name": "Level 3: Core CS, Projects & System Design",
+    "format": "45-60 mins | Deep dive into your Flask/Java/SQL/MongoDB architecture",
+    "focus": [
+      "Database indexing & SQL vs NoSQL trade-offs",
+      "Concurrency in Java/Python",
+      "API scaling & caching"
+    ],
+    "pass_tip": "Be ready to explain every line and design decision in your resume projects.",
+    "_id": "1e9bffbed395"
+  },
+  {
+    "level": 4,
+    "name": "Level 4: Managerial & Behavioral (STAR)",
+    "format": "30-45 mins | Leadership, conflict resolution, ownership & culture fit",
+    "focus": [
+      "Situation-Task-Action-Result stories",
+      "Hackathon teamwork lessons",
+      "Long-term career vision"
+    ],
+    "pass_tip": "Prepare 4 crisp STAR stories covering failure, teamwork, deadline pressure, and initiative.",
+    "_id": "1ea0b5c11405"
+  }
+]

@@ -1,0 +1,34 @@
+[
+  {
+    "pathway": "GATE -> M.Tech / MS (IITs, IISc, NITs)",
+    "exams": "GATE (CS / DA / EC / EE / ME)",
+    "timeline": "Start prep in Sem 5 -> Exam in Feb (Sem 8)",
+    "benefits": "Monthly AICTE stipend, deep R&D labs, top product & research placements.",
+    "target_score": "AIR < 800 for top IITs",
+    "_id": "7c2a9755715d"
+  },
+  {
+    "pathway": "MS Abroad (USA, Germany, UK, Singapore)",
+    "exams": "GRE + IELTS / TOEFL (German public unis often waive GRE)",
+    "timeline": "Exams by Sem 6 -> Applications Oct-Dec (Sem 7)",
+    "benefits": "Global tech hubs, specialized AI/Robotics/VLSI labs, high ROI scholarships/TAships.",
+    "target_score": "CGPA 8.5+ | GRE 318+ | IELTS 7.5+",
+    "_id": "4e88064cfca7"
+  },
+  {
+    "pathway": "MBA / Tech Management (IIMs, ISB, Global)",
+    "exams": "CAT / XAT / GMAT",
+    "timeline": "CAT in Nov (Sem 7) or after 1-2 yrs work experience",
+    "benefits": "Product Management, Strategy Consulting, FinTech Leadership tracks.",
+    "target_score": "CAT 98+ percentile + strong profile",
+    "_id": "8308ae22d0da"
+  },
+  {
+    "pathway": "Direct PhD / Industrial R&D Fellowship",
+    "exams": "GATE / UGC-NET / Direct Institutional Interviews",
+    "timeline": "Publish 1-2 IEEE/Springer papers in Sem 6-8",
+    "benefits": "Cutting-edge AI, Quantum, or Semiconductor breakthroughs + funded fellowships.",
+    "target_score": "Strong publications + Faculty LORs",
+    "_id": "aa067a44bb0e"
+  }
+]

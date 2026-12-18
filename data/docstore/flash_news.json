@@ -1,0 +1,34 @@
+[
+  {
+    "tag": "HACKATHON",
+    "title": "Smart India Hackathon & National AI Buildathon Registrations Open",
+    "summary": "Teams of 4-6 engineering students can pitch Edge AI, FinTech, and CleanTech prototypes.",
+    "date": "2026-12-17",
+    "priority": "high",
+    "_id": "510a98fb6f70"
+  },
+  {
+    "tag": "CAREER",
+    "title": "2027 Summer Internship Hiring Drives Favor Python + Java + SQL Full-Stack Profiles",
+    "summary": "Product companies report 38% higher shortlists for candidates with deployed SQL + NoSQL projects.",
+    "date": "2026-12-16",
+    "priority": "high",
+    "_id": "dd8fbdd040d7"
+  },
+  {
+    "tag": "EXAM",
+    "title": "GATE 2027 CS & DA Mock Window + Semester End-Term Schedules Updated",
+    "summary": "Use the Exam Conduction simulator to benchmark DSA, DBMS, and Java concurrency readiness.",
+    "date": "2026-12-15",
+    "priority": "medium",
+    "_id": "7f24b3e6703b"
+  },
+  {
+    "tag": "TECH",
+    "title": "Open-Source Agentic AI & RISC-V Embedded Tracks Gain Industry Certifications",
+    "summary": "Free foundational badges now offered across Linux Foundation, NPTEL, and Cloud Skills Boost.",
+    "date": "2026-12-14",
+    "priority": "medium",
+    "_id": "b0d3182d1736"
+  }
+]

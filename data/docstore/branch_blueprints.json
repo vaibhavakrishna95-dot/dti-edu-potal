@@ -1,0 +1,167 @@
+[
+  {
+    "code": "CSE",
+    "title": "Computer Science & Engineering",
+    "ideal_for": "Problem solvers who love algorithms, building software products, cloud backends, and system architecture.",
+    "core_subjects": [
+      "Data Structures & Algorithms",
+      "Operating Systems",
+      "DBMS (SQL & NoSQL)",
+      "Computer Networks",
+      "Compiler Design"
+    ],
+    "tools": [
+      "Python",
+      "Java",
+      "C++",
+      "PostgreSQL/SQLite",
+      "MongoDB",
+      "Docker",
+      "Git"
+    ],
+    "weights": {
+      "coding": 5,
+      "math": 4,
+      "hardware": 1,
+      "systems": 5,
+      "design": 3
+    },
+    "_id": "fb20e49352f8"
+  },
+  {
+    "code": "AIDS",
+    "title": "Artificial Intelligence & Data Science",
+    "ideal_for": "Analytical thinkers passionate about probability, machine learning, LLMs, and data-driven products.",
+    "core_subjects": [
+      "Linear Algebra & Probability",
+      "Machine Learning",
+      "Deep Learning",
+      "NLP & Vision",
+      "Big Data Engineering"
+    ],
+    "tools": [
+      "Python",
+      "NumPy/Pandas",
+      "PyTorch",
+      "SQL",
+      "MongoDB",
+      "Jupyter"
+    ],
+    "weights": {
+      "coding": 4,
+      "math": 5,
+      "hardware": 1,
+      "systems": 3,
+      "design": 3
+    },
+    "_id": "a94919d840f6"
+  },
+  {
+    "code": "ECE",
+    "title": "Electronics & Communication Engineering",
+    "ideal_for": "Builders fascinated by microchips, IoT sensors, signal processing, and hardware-software co-design.",
+    "core_subjects": [
+      "Digital Electronics",
+      "VLSI Design",
+      "Microcontrollers & RTOS",
+      "Signals & Systems",
+      "Communication Networks"
+    ],
+    "tools": [
+      "Verilog",
+      "Embedded C",
+      "MATLAB",
+      "KiCad",
+      "Python"
+    ],
+    "weights": {
+      "coding": 3,
+      "math": 4,
+      "hardware": 5,
+      "systems": 4,
+      "design": 3
+    },
+    "_id": "bb40c3bcbe2f"
+  },
+  {
+    "code": "EEE",
+    "title": "Electrical & Electronics Engineering",
+    "ideal_for": "Innovators interested in EV powertrains, renewable grids, robotics actuation, and control systems.",
+    "core_subjects": [
+      "Circuit Theory",
+      "Power Electronics",
+      "Control Systems",
+      "Electrical Machines",
+      "Smart Grids"
+    ],
+    "tools": [
+      "Simulink",
+      "MATLAB",
+      "LabVIEW",
+      "Embedded C",
+      "Python"
+    ],
+    "weights": {
+      "coding": 2,
+      "math": 4,
+      "hardware": 5,
+      "systems": 4,
+      "design": 2
+    },
+    "_id": "e49d8707ef23"
+  },
+  {
+    "code": "MECH",
+    "title": "Mechanical & Robotics Engineering",
+    "ideal_for": "Hands-on creators drawn to 3D product design, robotics kinematics, manufacturing, and thermal engineering.",
+    "core_subjects": [
+      "Engineering Mechanics",
+      "Thermodynamics",
+      "CAD/CAM & FEA",
+      "Robotics & Automation",
+      "Fluid Mechanics"
+    ],
+    "tools": [
+      "SolidWorks",
+      "ANSYS",
+      "AutoCAD",
+      "ROS2",
+      "Python"
+    ],
+    "weights": {
+      "coding": 2,
+      "math": 4,
+      "hardware": 4,
+      "systems": 3,
+      "design": 5
+    },
+    "_id": "45a9ba35f056"
+  },
+  {
+    "code": "CIVIL",
+    "title": "Civil & Smart Infrastructure",
+    "ideal_for": "Planners who want to design resilient bridges, sustainable smart cities, and digital twin construction.",
+    "core_subjects": [
+      "Structural Analysis",
+      "Geotechnical Engineering",
+      "BIM & Surveying",
+      "Transportation Systems",
+      "Environmental Engg"
+    ],
+    "tools": [
+      "AutoCAD",
+      "Revit BIM",
+      "STAAD.Pro",
+      "GIS",
+      "Python"
+    ],
+    "weights": {
+      "coding": 1,
+      "math": 3,
+      "hardware": 3,
+      "systems": 3,
+      "design": 5
+    },
+    "_id": "be0e7cd770ff"
+  }
+]

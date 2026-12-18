@@ -1,0 +1,81 @@
+[
+  {
+    "tier": "Tier-1 Product / FAANG",
+    "examples": [
+      "Google",
+      "Microsoft",
+      "Amazon",
+      "Atlassian",
+      "Uber"
+    ],
+    "ctc_range": "18 - 45 LPA",
+    "must_have_skills": [
+      "DSA (Graphs/DP/Trees)",
+      "Advanced Java or Python",
+      "System Design (LLD/HLD)",
+      "SQL Query Optimization",
+      "OS & Concurrency"
+    ],
+    "min_cgpa": 7.5,
+    "_id": "10188e3e585a"
+  },
+  {
+    "tier": "FinTech & High-Growth SaaS",
+    "examples": [
+      "Razorpay",
+      "Stripe",
+      "CRED",
+      "Zoho",
+      "Freshworks"
+    ],
+    "ctc_range": "12 - 28 LPA",
+    "must_have_skills": [
+      "REST APIs (Flask/Spring)",
+      "JavaScript/TypeScript",
+      "SQL + MongoDB",
+      "Clean Code & Testing",
+      "API Security"
+    ],
+    "min_cgpa": 7.0,
+    "_id": "f20a3b2cb24c"
+  },
+  {
+    "tier": "Core Silicon & Embedded R&D",
+    "examples": [
+      "Qualcomm",
+      "Texas Instruments",
+      "NVIDIA",
+      "Bosch",
+      "ARM"
+    ],
+    "ctc_range": "12 - 30 LPA",
+    "must_have_skills": [
+      "C/C++ & Embedded RTOS",
+      "Digital VLSI / Verilog",
+      "Computer Architecture",
+      "Python Automation",
+      "Signal Processing"
+    ],
+    "min_cgpa": 7.5,
+    "_id": "9ed078dc559b"
+  },
+  {
+    "tier": "Global IT & Enterprise Consulting",
+    "examples": [
+      "TCS Digital/Prime",
+      "Accenture",
+      "Infosys SP",
+      "Cognizant GenC"
+    ],
+    "ctc_range": "6.5 - 12 LPA",
+    "must_have_skills": [
+      "Aptitude & Reasoning",
+      "Core Java / Python",
+      "SQL Joins & Normalization",
+      "SDLC & Cloud Basics",
+      "Communication"
+    ],
+    "min_cgpa": 6.5,
+    "_id": "8c9697c704b1"
+  }
+]

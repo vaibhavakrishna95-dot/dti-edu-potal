@@ -1,0 +1,59 @@
+[
+  {
+    "title": "Smart Campus Academic & Placement Copilot",
+    "theme": "EdTech / AI",
+    "difficulty": "Intermediate",
+    "stack": [
+      "Python Flask",
+      "Java Analytics",
+      "SQLite",
+      "MongoDB",
+      "JS/CSS"
+    ],
+    "mvp_scope": "Student CGPA predictor + mock exam engine + skill gap analyzer in 24 hours.",
+    "judging_edge": "Live working demo with real SQL persistence and crisp technical UI.",
+    "_id": "7ad1a7df255a"
+  },
+  {
+    "title": "Zero-Wait Smart Healthcare Triage & Tele-Queue",
+    "theme": "HealthTech",
+    "difficulty": "Intermediate",
+    "stack": [
+      "Python FastAPI/Flask",
+      "PostgreSQL",
+      "WebSockets",
+      "JS"
+    ],
+    "mvp_scope": "Patient symptom intake, priority queue scoring, and live doctor dashboard.",
+    "judging_edge": "Clear latency metrics and edge-case offline fallback.",
+    "_id": "26ef9dba34fa"
+  },
+  {
+    "title": "FinGuard: Real-Time Micro-Fraud Anomaly Engine",
+    "theme": "FinTech",
+    "difficulty": "Advanced",
+    "stack": [
+      "Java Spring/HttpServer",
+      "Python ML",
+      "MongoDB",
+      "SQLite"
+    ],
+    "mvp_scope": "Streaming transaction scorer flagging anomalous velocity & geo-jumps.",
+    "judging_edge": "Explainable risk score breakdown per transaction.",
+    "_id": "fd312dc6f407"
+  },
+  {
+    "title": "GridPulse: Smart Campus Energy & Solar Optimizer",
+    "theme": "CleanTech / IoT",
+    "difficulty": "Beginner-Friendly",
+    "stack": [
+      "Python",
+      "MQTT Simulator",
+      "SQLite",
+      "Charting JS"
+    ],
+    "mvp_scope": "Simulated lab power telemetry with automated peak-load alerts.",
+    "judging_edge": "Quantified kWh and carbon savings projection.",
+    "_id": "b85be34c31d2"
+  }
+]

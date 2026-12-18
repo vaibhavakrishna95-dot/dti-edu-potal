@@ -1,0 +1,50 @@
+[
+  {
+    "name": "NPTEL / SWAYAM",
+    "category": "University Core",
+    "cost": "100% Free Learning",
+    "best_for": "IIT/IISc lectures in DSA, DBMS, Java, Python, VLSI & GATE prep",
+    "url": "https://nptel.ac.in",
+    "_id": "282b3e25e092"
+  },
+  {
+    "name": "freeCodeCamp",
+    "category": "Full-Stack & JS",
+    "cost": "100% Free + Certs",
+    "best_for": "HTML, CSS, JavaScript, Python, SQL & hands-on projects",
+    "url": "https://www.freecodecamp.org",
+    "_id": "b9b4903e482d"
+  },
+  {
+    "name": "Harvard CS50",
+    "category": "Computer Science",
+    "cost": "Free",
+    "best_for": "Deep CS foundations in C, Python, SQL, and Web",
+    "url": "https://cs50.harvard.edu",
+    "_id": "ab1c2a90fd28"
+  },
+  {
+    "name": "Roadmap.sh",
+    "category": "Career Tracks",
+    "cost": "Free Open Source",
+    "best_for": "Step-by-step interactive skill trees for Backend, AI, DevOps & Java",
+    "url": "https://roadmap.sh",
+    "_id": "c3480f4483dd"
+  },
+  {
+    "name": "LeetCode / NeetCode",
+    "category": "DSA & Interviews",
+    "cost": "Free Tier",
+    "best_for": "Pattern-based coding interview prep & company-tagged problems",
+    "url": "https://neetcode.io",
+    "_id": "aee1cac9a495"
+  },
+  {
+    "name": "MIT OpenCourseWare",
+    "category": "Research & Math",
+    "cost": "Free",
+    "best_for": "Linear Algebra, Algorithms (6.006), and AI theory",
+    "url": "https://ocw.mit.edu",
+    "_id": "e8c226cdb2e9"
+  }
+]

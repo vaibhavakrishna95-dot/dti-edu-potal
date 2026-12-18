@@ -1,0 +1,52 @@
+[
+  {
+    "level": "Beginner",
+    "name": "Student Academic & CGPA Ledger",
+    "stack": [
+      "Python",
+      "SQLite",
+      "HTML/CSS/JS"
+    ],
+    "outcomes": [
+      "Relational schema design",
+      "CRUD REST API",
+      "SGPA/CGPA accuracy"
+    ],
+    "status": "In Progress",
+    "_id": "b703ee480269"
+  },
+  {
+    "level": "Intermediate",
+    "name": "Polyglot Exam & Placement Readiness Engine",
+    "stack": [
+      "Flask",
+      "Advanced Java",
+      "SQLite",
+      "MongoDB"
+    ],
+    "outcomes": [
+      "Service-to-service orchestration",
+      "Timer-based exam engine",
+      "Document store analytics"
+    ],
+    "status": "Planned",
+    "_id": "92789ff326ed"
+  },
+  {
+    "level": "Capstone",
+    "name": "AI Code Reviewer & Interview Simulator",
+    "stack": [
+      "Python",
+      "Java AST Parser",
+      "PostgreSQL",
+      "Docker"
+    ],
+    "outcomes": [
+      "Static complexity analysis",
+      "Live sandbox evaluation",
+      "Cloud deployment"
+    ],
+    "status": "Planned",
+    "_id": "4a856dd2c398"
+  }
+]

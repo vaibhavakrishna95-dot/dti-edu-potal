@@ -1,0 +1,93 @@
+[
+  {
+    "domain": "Agentic AI & Multimodal Systems",
+    "horizon": "2026 - 2032",
+    "demand_growth": "+44% YoY",
+    "roles": [
+      "AI Systems Engineer",
+      "MLOps Architect",
+      "Applied Research Engineer"
+    ],
+    "skills": [
+      "Python",
+      "PyTorch",
+      "RAG/Vector DBs",
+      "Distributed Inference"
+    ],
+    "outlook": "Autonomous copilots, vertical domain agents, and edge AI accelerators are becoming core infrastructure.",
+    "_id": "57eb7fe775bb"
+  },
+  {
+    "domain": "Cloud-Native & Platform Engineering",
+    "horizon": "2026 - 2031",
+    "demand_growth": "+32% YoY",
+    "roles": [
+      "Platform Engineer",
+      "Site Reliability Engineer",
+      "Backend Architect"
+    ],
+    "skills": [
+      "Java/Spring",
+      "Python/Flask",
+      "PostgreSQL",
+      "Kubernetes",
+      "Terraform"
+    ],
+    "outlook": "High-throughput microservices combining polyglot Java/Python backends with SQL + MongoDB persistence.",
+    "_id": "4f4c24825d35"
+  },
+  {
+    "domain": "Semiconductors, VLSI & Embedded IoT",
+    "horizon": "2026 - 2034",
+    "demand_growth": "+36% YoY",
+    "roles": [
+      "RTL Design Engineer",
+      "Embedded Firmware Lead",
+      "Verification Engineer"
+    ],
+    "skills": [
+      "SystemVerilog",
+      "Embedded C/C++",
+      "RTOS",
+      "RISC-V"
+    ],
+    "outlook": "Domestic fab investments and AI silicon accelerators are driving multi-decade hardware demand.",
+    "_id": "e277a4fb1119"
+  },
+  {
+    "domain": "Cybersecurity & Zero-Trust Systems",
+    "horizon": "2026 - 2033",
+    "demand_growth": "+35% YoY",
+    "roles": [
+      "AppSec Engineer",
+      "Cloud Security Analyst",
+      "Threat Researcher"
+    ],
+    "skills": [
+      "Network Security",
+      "Cryptography",
+      "Linux Internals",
+      "Python Automation"
+    ],
+    "outlook": "AI-assisted threat detection and regulatory compliance make security mandatory in every engineering org.",
+    "_id": "e64f61697586"
+  },
+  {
+    "domain": "Robotics, EVs & Autonomous Mobility",
+    "horizon": "2026 - 2034",
+    "demand_growth": "+29% YoY",
+    "roles": [
+      "Robotics Perception Engineer",
+      "BMS Controls Engineer",
+      "Mechatronics Lead"
+    ],
+    "skills": [
+      "ROS2",
+      "C++/Python",
+      "Control Theory",
+      "CAD/FEA"
+    ],
+    "outlook": "Warehouse automation, drones, and EV powertrains merge mechanical, electrical, and AI stacks.",
+    "_id": "c19d1c395a24"
+  }
+]

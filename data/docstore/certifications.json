@@ -1,0 +1,56 @@
+[
+  {
+    "name": "Oracle Certified Professional: Java SE Developer",
+    "provider": "Oracle",
+    "tier": "Core Backend",
+    "cost": "Paid Exam (Free Prep)",
+    "hours": 60,
+    "completed": false,
+    "_id": "1d875b0ac6a6"
+  },
+  {
+    "name": "AWS Certified Cloud Practitioner / Solutions Architect",
+    "provider": "AWS",
+    "tier": "Cloud",
+    "cost": "Paid Exam (Free Skill Builder)",
+    "hours": 45,
+    "completed": false,
+    "_id": "76a0b3d44dee"
+  },
+  {
+    "name": "NPTEL Programming, Data Structures & Algorithms using Python",
+    "provider": "IIT Madras / NPTEL",
+    "tier": "Academic",
+    "cost": "Free Audit / Nominal Exam",
+    "hours": 40,
+    "completed": false,
+    "_id": "1aea50e74064"
+  },
+  {
+    "name": "PostgreSQL / SQL Data Modeling Specialist",
+    "provider": "PostgreSQL / freeCodeCamp",
+    "tier": "Database",
+    "cost": "Free",
+    "hours": 25,
+    "completed": true,
+    "_id": "312607e543e1"
+  },
+  {
+    "name": "MongoDB Associate Developer",
+    "provider": "MongoDB University",
+    "tier": "NoSQL",
+    "cost": "Free Learning Path",
+    "hours": 30,
+    "completed": true,
+    "_id": "9186414f4cd6"
+  },
+  {
+    "name": "Google Data Analytics / TensorFlow Developer",
+    "provider": "Google / Coursera",
+    "tier": "AI & Data",
+    "cost": "Financial Aid Available",
+    "hours": 50,
+    "completed": false,
+    "_id": "c5e9630c7d78"
+  }
+]
